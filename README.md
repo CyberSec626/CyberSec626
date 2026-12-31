@@ -17,21 +17,22 @@ Cybersecurity professional with ~4 years of experience designing and deploying r
 ---
 
 ### 🧪 Featured Labs & Projects
-- **[LAB 01 - VulnWeb (OWASP Top 10:2025)](#):** Intentionally vulnerable web application designed for hands-on exploitation and remediation practice.
-- **[LAB 02 - Vuln LLM](#):** Isolated environment for testing AI/LLM security vulnerabilities.
-- **[LAB 03 - AD Vuln & MITRE ATT&CK](#):** Enterprise Active Directory lab integrated with Sysmon and Wazuh for attack simulation and detection engineering.
-- **[LAB 04 - Pivoting Lab](#):** Multi-network environment focused on lateral movement and tunneling techniques.
-- **[LAB 05 - Linux & Windows Privesc](#):** Dedicated privilege escalation VMs featuring realistic misconfigurations (NFS, FTP, services).
+
+|**Lab**|**Description**|
+|---|---|
+|**[LAB 01 - CorpWeb - OWASP Top 10: 2025](https://github.com/CyberSec626/Lab-CorpWeb-OWASP-Top-10-2025)**|Intentionally vulnerable web application designed for hands-on exploitation and remediation practice.|
+|**[LAB 02 - Lab Initial Access, Network Pivoting & Lateral Movement](https://github.com/CyberSec626/Lab-Initial-Access-Network-Pivoting-Lateral-Movement)**|Multi-network environment focused on lateral movement and tunneling techniques.|
+|**[LAB 03 - Lab AD Vulnerability and Monitoring with SIEM](https://github.com/CyberSec626/Lab-AD-Vulnerability-and-Monitoring-with-SIEM)**|Enterprise Active Directory lab integrated with Sysmon and Wazuh for attack simulation and detection engineering.|
 
 ---
 
 ### 📜 Key Certifications
-- **CEH** — Certified Ethical Hacker *(EC-Council)*
-- **CPTE** — Certified Penetration Testing Expert *(Acadi-TI)*
-- **EHE** — Ethical Hacking Essentials *(EC-Council)*
-- **CSAE** — Certified Security Architect Expert *(Acadi-TI)*
-- **CNSE** — Certified Network Security Expert *(Acadi-TI)*
-- **FTIA** — Foundation Threat Intelligence Analyst *(arcX)*
+- **CEH** - Certified Ethical Hacker *(EC-Council)*
+- **CPTE** - Certified Penetration Testing Expert *(Acadi-TI)*
+- **EHE** - Ethical Hacking Essentials *(EC-Council)*
+- **CSAE** - Certified Security Architect Expert *(Acadi-TI)*
+- **CNSE** - Certified Network Security Expert *(Acadi-TI)*
+- **FTIA** - Foundation Threat Intelligence Analyst *(arcX)*
 
 > **Currently pursuing:** DCPT *(DESEC)* → HTB CPTS → HTB CDSA
 
