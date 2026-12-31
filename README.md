@@ -34,3 +34,11 @@ Cybersecurity professional with ~4 years of experience designing and deploying r
 - **FTIA** — Foundation Threat Intelligence Analyst *(arcX)*
 
 > **Currently pursuing:** DCPT *(DESEC)* → HTB CPTS → HTB CDSA
+
+___
+
+🔗 **Connect with me:**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amaraisantos)
+[![Blog](https://img.shields.io/badge/Blog-amaraisantos.com-2ea44f?style=flat&logo=google-chrome&logoColor=white)](https://amaraisantos.com/)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@Amara%C3%ADSantos)
+[![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-9FEF00?style=flat&logo=hackthebox&logoColor=black)](https://profile.hackthebox.com/profile/019cc65d-6511-73df-9673-824a06025786)
