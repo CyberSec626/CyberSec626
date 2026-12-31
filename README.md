@@ -1,30 +1,36 @@
-### 📝 About Me
 
-🔒 Cybersecurity professional and enthusiast with a passion for ethical hacking and security assessment.
+# Hi, I'm Amaraí Santos 👋
+**Pentester | Offensive Security Lab Developer | Cybersecurity Analyst**
 
-<!---
-CyberSec626/CyberSec626 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Cybersecurity professional with ~4 years of experience designing and deploying realistic offensive and defensive laboratories — covering **Web Applications, Active Directory, Linux/Windows environments, containers, and SIEM monitoring (Wazuh)**. Focused on vulnerability assessment, penetration testing (PTES / OWASP WSTG), and hands-on security engineering.
 
+🔗 **Links:** [LinkedIn](https://www.linkedin.com/in/amaraisantos) | [Portfolio & Blog](https://amaraisantos.com/)
 
-### 🛠️ Tools & Technologies:
+---
 
-<p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=windows,kali,debian,powershell,bash,py,vscode,github,md,obsidian,discord" />
-  </a>
-</p>
+### 🛠️ Core Stack & Technologies
+- **Offensive & Pentest:** Nmap, Burp Suite, Metasploit, BloodHound, Impacket, NetExec, SQLMap, Hydra
+- **Infrastructure & Labs:** Linux (Debian/Kali), Windows Server / Active Directory, Docker, VMware, OVH Cloud
+- **Defense & Detection:** Wazuh SIEM, Sysmon, Atomic Red Team, Log Analysis, MITRE ATT&CK Mapping
+- **Scripting & Development:** Python, Bash, Django, PostgreSQL, C / x86-64 Assembly (studying)
 
-___
-| **MINHAS CERTIFICAÇÕES** |
-| --- |
-| CEH - Certified Ethical Hacker (EC-Council) |
-| EHE - Ethical Hacking Essentials (EC-Council) |
-| CPTE - Certified Penetration Testing Expert (Acadi-TI) |
-| CSAE - Certified Security Architect Expert (Acadi-TI) |
-| CNSE - Certified Network Security Expert (Acadi-TI) | 
-| FTIA - Fundation Threat Intelligence Analyst (arcX) |
-| NSE 2 - Network Security Associate 2 (Fortinet)  |
-| NSE 1 - Network Security Associate 1 (Fortinet)  |
-| CAPC - Cybersecurity Awareness Professional Certification (CertiProf) |
+---
+
+### 🧪 Featured Labs & Projects
+- **[LAB 01 - VulnWeb (OWASP Top 10:2025)](#):** Intentionally vulnerable web application designed for hands-on exploitation and remediation practice.
+- **[LAB 02 - Vuln LLM](#):** Isolated environment for testing AI/LLM security vulnerabilities.
+- **[LAB 03 - AD Vuln & MITRE ATT&CK](#):** Enterprise Active Directory lab integrated with Sysmon and Wazuh for attack simulation and detection engineering.
+- **[LAB 04 - Pivoting Lab](#):** Multi-network environment focused on lateral movement and tunneling techniques.
+- **[LAB 05 - Linux & Windows Privesc](#):** Dedicated privilege escalation VMs featuring realistic misconfigurations (NFS, FTP, services).
+
+---
+
+### 📜 Key Certifications
+- **CEH** — Certified Ethical Hacker *(EC-Council)*
+- **CPTE** — Certified Penetration Testing Expert *(Acadi-TI)*
+- **EHE** — Ethical Hacking Essentials *(EC-Council)*
+- **CSAE** — Certified Security Architect Expert *(Acadi-TI)*
+- **CNSE** — Certified Network Security Expert *(Acadi-TI)*
+- **FTIA** — Foundation Threat Intelligence Analyst *(arcX)*
+
+> **Currently pursuing:** DCPT *(DESEC)* → HTB CPTS → HTB CDSA
